@@ -3,12 +3,12 @@ export async function main(ns) {
 
 
     //Two options
-    //Hack a single predetermined server
-    const target = "";
-    //or hack the server the script is hosted on
+    //Hack a single predetermined server ...
+    const target = "joesguns";
+    //... or hack the server the script is hosted on
     //const target = ns.getHostname(); 
     
-    // Safety dont hack home
+    // Safety: dont try to hack home
     if (target === "home" || target.startsWith("pserv")) {
         return;
     }

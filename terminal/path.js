@@ -1,6 +1,14 @@
 export async function main(ns) {
 
-    const target = "run4theh111z"; 
+    // Put any server into the target field and this will give you a list of commands to connect to that server
+    // all servers you need to backdoor for factions
+    // CSEC 
+    // avmnite-02h
+    // I.I.I.I
+    // run4theh111z
+    // fulcrumassets 
+
+    const target = ns.args[0]; 
     
     let visited = new Set();
     let path = [];

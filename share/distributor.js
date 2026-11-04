@@ -29,7 +29,7 @@ export async function main(ns) {
 
     for (let server of allServers) {
         if (!ns.hasRootAccess(server)) {
-            ns.tprint(`Pominięto ${server}: brak Root Access (Nuke)`);
+            ns.tprint(`SKIPPED: ${server} - No root access`);
             continue;
         }
 
@@ -56,9 +56,9 @@ export async function main(ns) {
         let threads = Math.floor(availableRam / scriptRam);
         if (threads > 0) {
             ns.exec(activeScript, server, threads);
-            ns.tprint(`Launched on ${server} with ${threads} threads.`);
+            ns.tprint(`SUCCESS: Launched on ${server} with ${threads} threads.`);
         }else {
-            ns.tprint(`Skipped ${server}: not enough RAM`);
+            ns.tprint(`SKIPPED: ${server} - not enough RAM`);
         }
     }
 }

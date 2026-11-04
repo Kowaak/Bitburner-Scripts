@@ -1,16 +1,16 @@
 import { buildNetwork, networkToServerList, disableLogs } from './utils.js'
 
-//redundant
+//redundant and pretty bad honestly, but it needs to be next to utils so it just stays here
 
 export async function main(ns) {
   disableLogs(ns);
 
-  //Utworzenie listy ze znukowanych serwerów 
+  //List of nuked servers
   const network = buildNetwork(ns)
   const networkList = networkToServerList(network)
   const nuked = networkList.filter((server) => ns.hasRootAccess(server))
 
-  //Ustalenie hosta z najwyższym poziomem
+  //Finding the host with the biggest lvl
   let maxlvl = 1
   let curlvl = 1
   let hostname = "n00dles"
@@ -21,7 +21,7 @@ export async function main(ns) {
       hostname = host
     }
   }
-  //Hakowanie
+
   while (true) {
     await ns.grow(hostname);
     await ns.weaken(hostname);
