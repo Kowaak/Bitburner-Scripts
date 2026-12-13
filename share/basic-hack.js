@@ -8,7 +8,7 @@ export async function main(ns) {
     //... or hack the server the script is hosted on
     //const target = ns.getHostname(); 
     
-    // Safety: dont try to hack home
+    // Safety: dont try to hack player owned servers
     if (target === "home" || target.startsWith("pserv")) {
         return;
     }

@@ -8,7 +8,7 @@ export async function main(ns) {
   "Netburners", 
   // "Slum Snakes", 
   "The Black Hand", 
-  "Tetrads", 
+  //"Tetrads", 
   "Daedalus",
   "Illuminati"
   ];

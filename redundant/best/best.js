@@ -1,6 +1,6 @@
 import { buildNetwork, networkToServerList, disableLogs } from './utils.js'
 
-//redundant and pretty bad honestly, but it needs to be next to utils so it just stays here
+//redundant and pretty bad honestly
 
 export async function main(ns) {
   disableLogs(ns);

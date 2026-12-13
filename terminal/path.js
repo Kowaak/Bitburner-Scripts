@@ -1,7 +1,10 @@
 export async function main(ns) {
 
     // Put any server into the target field and this will give you a list of commands to connect to that server
+    // kinda redundant with my new nuke.js auto backdoor feature but its still fine to find some random server you might want
+
     // all servers you need to backdoor for factions
+    
     // CSEC 
     // avmnite-02h
     // I.I.I.I
